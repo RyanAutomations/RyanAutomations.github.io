@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Household Books</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A personal finance dashboard run like a company’s monthly close, built with AI. Try the demo on fictional data.">
+<meta property="og:title" content="Household Books">
+<meta property="og:description" content="A personal finance dashboard run like a company’s monthly close, built with AI. Try the demo on fictional data.">
+<meta property="og:image" content="https://ryanautomations.github.io/household-books/preview.png">
+<meta name="theme-color" content="#15181a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231c2023'/%3E%3Cpath d='M8 21h4M14 21h4v-6h-4zM20 21h4V9h-4z' stroke='%2393b3bf' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<nav class="in" aria-label="Main"><a href="../">RyanAutomations</a><div><a href="../#projects">Projects</a><a href="../#capabilities">Capabilities</a></div></nav>
+
+<header class="in intro">
+<h1>Household Books</h1>
+<p>My personal finance AI. I run my household’s books like a company closes its month.</p>
+<div class="links"><a href="demo/">Try the demo</a></div>
+<p class="note">The demo shows a fictional household. Every name, store, amount and account in it is invented, and my real books stay private.</p>
+</header>
+<div class="in page">
+<main id="about">
+<div class="wide">
+<figure><a href="demo/#/overview"><img src="overview.webp" width="1440" height="953" alt="Dashboard overview: net cash flow for October 2026, a chart by month, income, living costs and savings rate"></a><figcaption>The overview opens with an answer, then shows what changed</figcaption></figure>
+<div class="duo">
+<figure><a href="demo/#/flow?g=ltm"><img src="money-flow.webp" width="1440" height="953" alt="Money flow chart running from income to taxes, living costs and saving"></a><figcaption>Where a year of money went</figcaption></figure>
+<figure><a href="demo/#/runrate"><img src="run-rate.webp" width="1440" height="953" alt="Run rate page with the average monthly cost over time"></a><figcaption>What a normal month costs</figcaption></figure>
+</div></div>
+<div><h2>What it does</h2><p>It gathers two years of transactions and payslips into one checked ledger, then answers three questions: did we come out ahead and why, what does a normal month cost, and can I trust these numbers? It runs 14 checks each time it loads. If one fails, it shows no figures at all.</p></div>
+<div><h2>Why I made it</h2><p>Budgeting apps show you charts, but they cannot tell you whether the numbers are right. I’m a CPA who has spent 20 years in accounting, so I built a system that can.</p></div>
+<div><h2>How it works</h2><p>Companies solved this long ago with a monthly close: gather everything, check it, explain what changed, sign it and lock it. I applied that to a household.</p>
+<ol class="steps">
+<li><h3>Clean the files offline</h3><p>Files are sorted and converted on my own computer. Names become aliases and long numbers are masked. If the privacy scan finds anything serious, nothing moves.</p></li>
+<li class="gate"><h3>Gate 1: Is everything here?</h3><p>No account is missing, the files are unchanged and the downloads are complete.</p></li>
+<li><h3>Build the ledgers</h3><p>Every bank, card and payslip line goes into a ledger, and money is counted once.</p></li>
+<li class="gate"><h3>Gate 2: Does it match the source?</h3><p>Every account matches its file, by row count and by dollar.</p></li>
+<li><h3>Report and explain</h3><p>Each budget line is compared with last month, last year and the plan. AI drafts the explanation and I answer the open questions.</p></li>
+<li class="gate"><h3>Gate 3: Can the month be locked?</h3><p>Reports agree with each other to the cent. No one, including me, can waive a report that does not match.</p></li>
+</ol></div>
+<div><h2>How AI helped</h2><p>I set the rules and made the decisions, and AI agents did most of the coding. AI makes confident mistakes, so the answer was proof instead of trust: totals must agree with the source or the work stops.</p></div>
+<div><h2>A five-stop tour of the demo</h2><ul class="proof tour">
+<li><a href="demo/#/overview?c=year">Start with the answer</a><p>One sentence says whether the month was better or worse, and why.</p></li>
+<li><a href="demo/#/overview?k=line:B112">Open up a number</a><p>The Groceries panel points out that a gift card distorted the month.</p></li>
+<li><a href="demo/#/runrate">See what a normal month costs</a><p>And how much of it is a choice.</p></li>
+<li><a href="demo/#/flow?g=ltm">Follow a year of money</a><p>From pay to where it ended up, on one screen.</p></li>
+<li><a href="demo/#/close">Check the checks</a><p>The 14 tests behind the figures, shown here with sample results.</p></li>
+</ul></div>
+<div><h2>What’s behind each capability</h2><ul class="proof">
+<li><h3>AI-assisted development</h3><p>I wrote the requirements, made the rulings and approved each change. Claude and Claude Code did the research, wrote most of the code and tested it, over 30+ numbered changes.</p></li>
+<li><h3>AI agents</h3><p>Agents run the steps of the monthly close and draft the review of what changed. They stop at three gates and wait for my approval.</p></li>
+<li><h3>Context engineering</h3><p>Written agent rules, one register of accounting rules and a record of every session, so a new AI session can pick up the work cold.</p></li>
+<li><h3>LLM integration</h3><p>A Gemma model running on my own computer reads screenshots and PDFs. Its work is always treated as a draft and checked.</p></li>
+<li><h3>Python</h3><p>About 25,000 lines, mostly written by AI under my direction, with pandas, NumPy and pdfplumber. It cleans the files, builds the ledgers, runs the checks and serves the private dashboard.</p></li>
+<li><h3>Web development</h3><p>A React dashboard with six pages, search, a side panel for every figure, and light and dark modes. The demo runs entirely in your browser.</p></li>
+<li><h3>Automated testing</h3><p>27 automated tests of the original dashboard, plus tests that break things on purpose. The demo’s answers matched the original’s on 6,600+ requests.</p></li>
+<li><h3>Security and access control</h3><p>Names and account numbers are masked offline, and a privacy scan must pass before any online AI sees a file. Code blocks AI sessions from opening the private folders.</p></li>
+<li><h3>Data pipelines</h3><p>Bank, card, payslip and payment app files are turned into one spending ledger and one income ledger, with every row traceable to its source.</p></li>
+<li><h3>Data analysis</h3><p>Budget to actual, run rate, essential against optional spending, and price rises found automatically.</p></li>
+<li><h3>Data visualization</h3><p>A bridge chart of what changed, a heat map of spending, and a money flow chart that ties back to net cash flow.</p></li>
+<li><h3>Workflow automation</h3><p>Scripts sort the files, build the reports and lock the month, stopping if anything fails to tie.</p></li>
+<li><h3>Product design</h3><p>I dropped a first app that answered almost anything and rebuilt it around a few questions worth asking every month.</p></li>
+</ul></div>
+<p class="soft">The original runs only on my computer, with a Python back end. The demo repeats its calculations in your browser on fictional data. It has no server, no login and no live AI.</p>
+</main>
+<aside aria-label="Capabilities used">
+<div><h2>Working with AI</h2><ul class="caps">
+<li><span>AI-assisted development</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>AI agents</span><span class="lv">Solid</span><span class="bar l2"></span></li>
+<li><span>Context engineering</span><span class="lv">Solid</span><span class="bar l2"></span></li>
+<li><span>LLM integration</span><span class="lv">Light</span><span class="bar l1"></span></li>
+</ul></div>
+<div><h2>Software</h2><ul class="caps">
+<li><span>Python</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>Web development</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>Automated testing</span><span class="lv">Solid</span><span class="bar l2"></span></li>
+<li><span>Security and access control</span><span class="lv">Solid</span><span class="bar l2"></span></li>
+</ul></div>
+<div><h2>Data</h2><ul class="caps">
+<li><span>Data pipelines</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>Data analysis</span><span class="lv">Solid</span><span class="bar l2"></span></li>
+<li><span>Data visualization</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+</ul></div>
+<div><h2>Automation and delivery</h2><ul class="caps">
+<li><span>Workflow automation</span><span class="lv">Solid</span><span class="bar l2"></span></li>
+<li><span>Product design</span><span class="lv">Solid</span><span class="bar l2"></span></li>
+</ul></div>
+</aside>
+</div>
+<footer><div class="in"><span>Code and new projects are on GitHub.</span><a href="https://github.com/RyanAutomations">github.com/RyanAutomations</a></div></footer>
+</body>
+</html>

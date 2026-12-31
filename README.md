@@ -4,6 +4,7 @@ My personal website, showcasing the projects I've built with AI. It is plain HTM
 
 - `index.html` is the landing page: projects, then capabilities.
 - Each project has its own folder and page, for example `snow-forecast/index.html`.
+- `household-books/demo/` is the built Household Books demo. It runs in the browser on fictional data only. Do not edit it by hand.
 - `site.css` holds the colours, fonts and layout.
 
 ## Capabilities menu
