@@ -3,99 +3,77 @@
 <head>
 <meta charset="utf-8">
 <title>RyanAutomations</title>
-<meta name="claude:search" content="A personal portfolio website for projects built with AI. Visitors read about each project and where to find the code. An illustrated workshop machine in teal, orange and yellow fills the top. Also called a personal site, showcase or project gallery.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Projects built with AI by RyanAutomations.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c6a70'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23ffd873' stroke-width='5'/%3E%3C/svg%3E">
+<meta name="description" content="Projects built with AI by RyanAutomations, and the capabilities behind them.">
+<meta name="theme-color" content="#15181a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231c2023'/%3E%3Cpath d='M8 21h4M14 21h4v-6h-4zM20 21h4V9h-4z' stroke='%2393b3bf' stroke-width='2' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&display=swap">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<a class="skip" href="#projects">Skip to projects</a>
+<a class="skip" href="#projects">Skip to content</a>
+<nav class="in" aria-label="Main"><a href="./">RyanAutomations</a><div><a href="#projects">Projects</a><a href="#capabilities">Capabilities</a></div></nav>
 
-<div class="top">
-  <nav class="in" aria-label="Main">
-    <a href="#top" id="top"><b>RyanAutomations</b></a>
-    <div><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
-  </nav>
-  <div class="in hello">
-    <h1>Things I’ve built with AI</h1>
-    <div>
-      <!-- EDIT: one or two sentences to welcome people -->
-      <p>This is where I share the projects I make, what each one does and how AI helped me build it.</p>
-      <a class="btn" href="#projects">See the projects</a>
-    </div>
-  </div>
-  <svg class="scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A workshop machine: an idea goes in on a conveyor belt and a finished project comes out">
-    <defs>
-      <linearGradient id="m" x1="0" x2="1"><stop stop-color="#e2f6ee"/><stop offset="1" stop-color="#a5d8cd"/></linearGradient>
-      <linearGradient id="o" x1="0" x2="1"><stop stop-color="#ff7d52"/><stop offset="1" stop-color="#e84a22"/></linearGradient>
-      <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe7a6"/><stop offset="1" stop-color="#f9b98a"/></linearGradient>
-      <clipPath id="c"><rect x="400" y="150" width="380" height="250" rx="26"/></clipPath>
-    </defs>
-    <!-- windows and their light -->
-    <g fill="url(#w)"><path d="M40 190V110a80 80 0 0 1 160 0v80zM1000 190V110a80 80 0 0 1 160 0v80z"/></g>
-    <g stroke="#0a5a60" stroke-width="9"><path d="M120 30v160M40 112h160M1080 30v160M1000 112h160"/></g>
-    <path d="M40 200h160l150 240H150zM1000 200h160l150 240h-200z" fill="#fff" opacity=".07"/>
-    <!-- shelves -->
-    <g><path d="M225 118h150v10H225zM805 118h150v10H805z" fill="#07474c"/>
-    <path d="M240 72h34v46h-34z" fill="#ffd873"/><path d="M280 84h28v34h-28z" fill="#a5d8cd"/><path d="M318 62h20v56h-20z" fill="#ff7d52"/>
-    <path d="M824 80h44v38h-44z" fill="#ff7d52"/><circle cx="902" cy="98" r="20" fill="#a5d8cd"/><path d="M928 70h16v48h-16z" fill="#ffd873"/></g>
-    <!-- floor -->
-    <path d="M0 446h1200v74H0z" fill="#07393d"/>
-    <!-- pipes -->
-    <path d="M470 160V60a24 24 0 0 1 24-24h180a24 24 0 0 1 24 24v100" fill="none" stroke="#07474c" stroke-width="30"/>
-    <path d="M465 160V60a29 29 0 0 1 29-29h180" fill="none" stroke="#2c959a" stroke-width="7"/>
-    <!-- belt -->
-    <path d="M150 412v50M330 412v50M860 412v50M1060 412v50" stroke="#052c30" stroke-width="16"/>
-    <rect x="-40" y="380" width="1280" height="40" rx="20" fill="#0b2a2c"/>
-    <path class="belt" d="M-40 384h1280" stroke="#ffd873" stroke-width="5"/>
-    <g fill="#a5d8cd"><circle cx="60" cy="401" r="10"/><circle cx="150" cy="401" r="10"/><circle cx="240" cy="401" r="10"/><circle cx="330" cy="401" r="10"/><circle cx="860" cy="401" r="10"/><circle cx="950" cy="401" r="10"/><circle cx="1050" cy="401" r="10"/><circle cx="1140" cy="401" r="10"/></g>
-    <!-- machine -->
-    <rect x="400" y="150" width="380" height="290" rx="26" fill="url(#m)"/>
-    <g clip-path="url(#c)"><path d="M690 150h90v290h-90z" fill="#7fc0b5" opacity=".55"/><path d="M400 150h380v12H400z" fill="#fff"/></g>
-    <path d="M384 270h36v112h-36zM760 270h36v112h-36z" fill="#07393d"/><path d="M378 258h48v16h-48zM754 258h48v16h-48z" fill="url(#o)"/>
-    <rect x="446" y="190" width="166" height="124" rx="16" fill="#07393d"/>
-    <circle cx="500" cy="244" r="15" fill="#ffd873"/><circle cx="560" cy="244" r="15" fill="#ffd873"/><path d="M506 276q24 20 48 0" fill="none" stroke="#ffd873" stroke-width="7" stroke-linecap="round"/>
-    <g class="gear"><circle cx="690" cy="236" r="35" fill="none" stroke="#e84a22" stroke-width="20"/><circle cx="690" cy="236" r="48" fill="none" stroke="#e84a22" stroke-width="16" stroke-dasharray="18.85 18.85"/></g>
-    <circle cx="690" cy="236" r="10" fill="#07393d"/>
-    <g fill="#e84a22"><circle cx="464" cy="350" r="13"/><circle cx="504" cy="350" r="13" fill="#0c6a70"/><circle cx="544" cy="350" r="13" fill="#f4b72e"/></g>
-    <g stroke="#07393d" stroke-width="7" stroke-linecap="round"><path d="M600 338h130M600 354h130M600 370h130"/></g>
-    <!-- idea going in -->
-    <path d="M292 374h70v8h-70z" fill="#052c30"/>
-    <g transform="rotate(-4 326 320)"><path d="M282 262h66l22 22v94h-88z" fill="#fff"/><path d="M348 262v22h22z" fill="#a5d8cd"/><circle cx="325" cy="314" r="18" fill="#f4b72e"/><path d="M317 330h16v13h-16z" fill="#07393d"/><path d="M299 358h54" stroke="#a5d8cd" stroke-width="6"/></g>
-    <g transform="rotate(5 170 330)"><path d="M130 284h80v94h-80z" fill="#f0fbf7"/><path d="M144 306h52M144 324h52M144 342h30" stroke="#a5d8cd" stroke-width="6"/></g>
-    <!-- project coming out -->
-    <rect x="816" y="270" width="124" height="110" rx="9" fill="url(#o)"/><path d="M826 296h104v74H826z" fill="#fff"/><g fill="#fff"><circle cx="832" cy="283" r="4"/><circle cx="846" cy="283" r="4"/></g>
-    <path d="M838 358v-20h16v20zM862 358v-34h16v34zM886 358v-48h16v48z" fill="#0c6a70"/>
-    <rect x="990" y="262" width="66" height="118" rx="11" fill="#052c30"/><path d="M997 274h52v92h-52z" fill="#ffd873"/><circle cx="1023" cy="310" r="15" fill="#e84a22"/><path d="M1007 340h32" stroke="#052c30" stroke-width="6"/>
-    <rect x="1098" y="296" width="96" height="84" fill="#d99a5b"/><path d="M1138 296h18v84h-18z" fill="#f3cf9c"/>
-    <text x="325" y="492">An idea</text><text x="590" y="492">AI and tinkering</text><text x="876" y="492">A project</text>
-  </svg>
+<header class="in intro">
+<!-- EDIT: welcome text -->
+<h1>Projects I’ve built with AI</h1>
+<p>What each one does, why I made it, and the skills that went into it.</p>
+</header>
+
+<main class="in">
+<div id="projects">
+<!-- One <article class="project"> per project. Each has its own folder and page. -->
+<article class="project">
+<div class="shots"><img src="snow-forecast/grid.webp" width="640" height="1385" alt="Forecast grid showing snowfall, wind and temperature"><img src="snow-forecast/snowpack.webp" width="640" height="1385" alt="Chart of projected snow depth with a confidence line"></div>
+<div class="side">
+<h2>Meadows Snow Forecast</h2>
+<p class="soft">A phone app that shows how much snow is coming to Mt. Hood Meadows, up to 35 days out, and how far to trust each day.</p>
+<div><h3>Deepest work</h3><ul class="caps">
+<li><span>AI-assisted development</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>Web development</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>API integration</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>Forecast modeling</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>Model evaluation</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>Workflow automation</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+</ul></div>
+<div class="links"><a href="snow-forecast/">About this project</a><a href="https://ryanautomations.github.io/Meadows-Snow-Forecast/">Open the app</a></div>
+</div>
+</article>
 </div>
 
-<main>
-<section class="work in" id="projects">
-  <header><h2>Projects</h2><p>Have a look around, and tell me what you think.</p></header>
-
-  <!-- EDIT: one <article> per project. Copy a whole block to add another.
-       To use a screenshot, replace the <svg> with <img src="name.png" alt="What it shows">.
-       To link to a live project, add <a class="btn" href="/folder-name/">Try it</a> under the </dl>. -->
-  <article>
-    <div class="pic shot"><img src="snow-forecast.png" width="780" height="1688" alt="The app on a phone, showing snowfall, wind and temperature for Mt. Hood Meadows in a grid"></div>
-    <div><h3>Meadows Snow Forecast</h3>
-    <dl><dt>What it does</dt><dd>A phone app that shows how much snow is coming to Mt. Hood Meadows at three elevations, up to 35 days out, with a confidence score for every day.</dd><dt>Why I made it</dt><dd>To replace a paid forecast subscription, using only free public data.</dd><dt>How AI helped</dt><dd>I decided what it should show and how it should work. Claude built it with me and publishes the updates.</dd></dl>
-    <p class="small">An independent project, not affiliated with Mt. Hood Meadows.</p>
-    <div class="links"><a class="btn" href="https://ryanautomations.github.io/Meadows-Snow-Forecast/">Open the app</a><a href="https://github.com/RyanAutomations/Meadows-Snow-Forecast">See the code</a></div></div>
-  </article>
+<section id="capabilities">
+<h2>Capabilities</h2>
+<p class="soft">I build with Claude, so these levels describe how far my projects go in each area. Every entry is backed by a project you can open.</p>
+<div class="scale">
+<div><div class="bar l1"></div><h3>Light</h3><p>A small part of a project.</p></div>
+<div><div class="bar l2"></div><h3>Solid</h3><p>A working feature relies on it.</p></div>
+<div><div class="bar l3"></div><h3>Deep</h3><p>Central to a project, with custom work behind it.</p></div>
+</div>
+<div class="menu">
+<div><h3>Working with AI</h3><ul class="caps">
+<li><span>AI-assisted development</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>Context engineering</span><span class="lv">Solid</span><span class="bar l2"></span></li>
+<li><span>Generative AI: voice</span><span class="lv">Solid</span><span class="bar l2"></span></li>
+</ul></div>
+<div><h3>Software</h3><ul class="caps">
+<li><span>Web development</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>API integration</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>Automated testing</span><span class="lv">Solid</span><span class="bar l2"></span></li>
+</ul></div>
+<div><h3>Data</h3><ul class="caps">
+<li><span>Forecast modeling</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>Model evaluation</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>Data visualization</span><span class="lv">Solid</span><span class="bar l2"></span></li>
+</ul></div>
+<div><h3>Automation and delivery</h3><ul class="caps">
+<li><span>Workflow automation</span><span class="lv">Deep</span><span class="bar l3"></span></li>
+<li><span>CI/CD and hosting</span><span class="lv">Solid</span><span class="bar l2"></span></li>
+<li><span>Product design</span><span class="lv">Solid</span><span class="bar l2"></span></li>
+</ul></div>
+</div>
 </section>
-
 </main>
-
-<footer class="end" id="contact">
-  <div class="in"><div><h2>Say hello</h2><p>My code and new projects are on GitHub.</p></div>
-  <a class="btn" href="https://github.com/RyanAutomations">RyanAutomations on GitHub</a></div>
-</footer>
+<footer><div class="in"><span>Code and new projects are on GitHub.</span><a href="https://github.com/RyanAutomations">github.com/RyanAutomations</a></div></footer>
 </body>
 </html>
